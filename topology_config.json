@@ -1,0 +1,62 @@
+{
+  "description": "Network topology configuration for p3_topo.py - 4 switches in ring topology",
+  "default_bandwidth": 10,
+  "links": [
+    {
+      "src": 1,
+      "dst": 2,
+      "bandwidth": 2,
+      "delay": "20ms",
+      "description": "s1 <-> s2: 2 Mbps"
+    },
+    {
+      "src": 2,
+      "dst": 1,
+      "bandwidth": 2,
+      "delay": "20ms",
+      "description": "s2 <-> s1: 2 Mbps (reverse)"
+    },
+    {
+      "src": 2,
+      "dst": 3,
+      "bandwidth": 2,
+      "delay": "10ms",
+      "description": "s2 <-> s3: 2 Mbps"
+    },
+    {
+      "src": 3,
+      "dst": 2,
+      "bandwidth": 2,
+      "delay": "10ms",
+      "description": "s3 <-> s2: 2 Mbps (reverse)"
+    },
+    {
+      "src": 3,
+      "dst": 4,
+      "bandwidth": 1,
+      "delay": "20ms",
+      "description": "s3 <-> s4: 1 Mbps"
+    },
+    {
+      "src": 4,
+      "dst": 3,
+      "bandwidth": 1,
+      "delay": "20ms",
+      "description": "s4 <-> s3: 1 Mbps (reverse)"
+    },
+    {
+      "src": 4,
+      "dst": 1,
+      "bandwidth": 1,
+      "delay": "15ms",
+      "description": "s4 <-> s1: 1 Mbps"
+    },
+    {
+      "src": 1,
+      "dst": 4,
+      "bandwidth": 1,
+      "delay": "15ms",
+      "description": "s1 <-> s4: 1 Mbps (reverse)"
+    }
+  ]
+}
